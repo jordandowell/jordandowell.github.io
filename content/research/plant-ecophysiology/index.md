@@ -10,6 +10,10 @@
   },
   "related_publications": [
     {
+      "page": "/publication/crop-plant-economics-spectrum-2026",
+      "relevance": "Synthesizes nearly 200 sunflower traits to connect environmental responses, domestication, and crop improvement with trait plasticity and resource-use strategies."
+    },
+    {
       "page": "/publication/sunflower-breeding-2024",
       "relevance": "Connects variation in leaf specialized metabolism and ecophysiology with breeding history across a sunflower association panel."
     },
